@@ -67,7 +67,12 @@ export function Comment({
               className="reply-button"
               onClick={() => setIsReplying(true)}
             >
-              <img src="./icon-edit.svg" />
+              <img
+                src="/images/icon-reply.svg"
+                className="reply-button"
+                alt=""
+              />
+              Reply{" "}
             </button>
           )}
           {isOwner && (
@@ -78,7 +83,7 @@ export function Comment({
                   className="delete-button"
                   alt=""
                 />
-                <img src="./icon-delete.svg" />
+                Delete
               </button>
               <button
                 className="edit-button"

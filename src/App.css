@@ -49,6 +49,10 @@
   font-weight: 700;
 }
 
+.reply-button {
+  color: #5357b6;
+}
+
 .comment-header button {
   display: flex;
   align-items: center;
