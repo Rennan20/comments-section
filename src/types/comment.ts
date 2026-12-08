@@ -10,4 +10,6 @@ export interface CommentType {
       webp: string;
     };
   };
+  replies?: CommentType[];
+  replyingTo?: string;
 }
